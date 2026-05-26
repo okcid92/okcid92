@@ -1,80 +1,84 @@
-# Welcome to My GitHub Profile
-
-Hi there! 👋 I'm **Alou Dicko**, a passionate developer and cybersecurity enthusiast from Ouagadougou, Burkina Faso. I'm a 3rd-year Licence MIAGE student at IBAM, specializing in DevOps, full-stack development, and cybersecurity. I'm always open to collaborations and new opportunities!
-
----
-
-## About Me
-
-- 🎓 **Education**: 3rd-year Licence MIAGE student at IBAM (Institut Burkinabè des Arts et Métiers)
-- 🔒 **Professional Goal**: Pursuing a Master's degree in Cybersecurity 
-- 🌱 Learning advanced techniques in **Cybersecurity**, **DevOps** (containerization & orchestration), and Machine Learning
-- 👯 Looking to collaborate on open source projects, innovative tech solutions, and cybersecurity initiatives
-- 💬 Ask me about **Django**, **React**, **Machine Learning**, **Docker**, **Linux**, **Bash scripting**, and **Cybersecurity**
-- 📫 How to reach me: [dickoalou04@gmail.com](mailto:dickoalou04@gmail.com)
-
----
-
-## Skills
-
-**Languages I have used**
-
-![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
-![Bash](https://img.shields.io/badge/-Bash-000000?style=flat&logo=gnubash&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat&logo=HTML5)
-<!-- ![CSS3](https://img.shields.io/badge/-CSS3-000000?style=flat&logo=CSS3&logoColor=1572B6) -->
-<!-- ![SQL](https://img.shields.io/badge/-SQL-000000?style=flat&logo=postsql) -->
-
-**Some of the technologies I have worked with**
-
-![Linux](https://img.shields.io/badge/-Linux-000000?style=flat&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/-Git-000000?style=flat&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=flat&logo=github&logoColor=FFFFFF)
-![Docker](https://img.shields.io/badge/-Docker-000000?style=flat&logo=docker&logoColor=2496ED)
-![DevOps](https://img.shields.io/badge/-DevOps-000000?style=flat&logo=azuredevops&logoColor=0078D7)
-![Django](https://img.shields.io/badge/-Django-000000?style=flat&logo=django&logoColor=092E20)
-![React](https://img.shields.io/badge/-React-000000?style=flat&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000000?style=flat&logo=postgresql&logoColor=336791)
-<!-- ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000000?style=flat&logo=kubernetes&logoColor=326CE5) -->
-<!-- ![Django REST](https://img.shields.io/badge/-Django%20REST-000000?style=flat&logo=django&logoColor=ff1709) -->
-<!-- ![TensorFlow](https://img.shields.io/badge/-TensorFlow-000000?style=flat&logo=tensorflow&logoColor=FF6F00)
-![Keras](https://img.shields.io/badge/-Keras-000000?style=flat&logo=keras&logoColor=D00000)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-000000?style=flat&logo=scikitlearn&logoColor=F7931E)
-![Pandas](https://img.shields.io/badge/-Pandas-000000?style=flat&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/-NumPy-000000?style=flat&logo=numpy&logoColor=013243) -->
-
----
-
-## 🎨 Vibe Coding Philosophy
-
-I believe in **"vibe coding"** — writing code that feels right, with clean logic, purposeful design, and the freedom to express my technical creativity. It's not just about functionality; it's about crafting solutions that are elegant, maintainable, and enjoyable to work with. I code with **passion, rhythm, and intent**. ✨
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=okcid92&show_icons=true&theme=radical&hide_border=true" height="220" alt="GitHub Stats" /> -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=okcid92&theme=radical&hide_border=true" height="350" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=okcid92&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=10" height="270" alt="Top Languages" />
-</p>
-
-<!-- Contribution Graph -->
-<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=okcid92&bg_color=011627&color=79d3c3&line=c792ea&point=ffeb95&area=true&hide_border=false" border-radius="15">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7c3aed&height=200&section=header&text=Alou%20Dicko&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DevOps%20%7C%20Full-Stack%20%7C%20Cybersecurity&descSize=18&descAlignY=58" />
+
+  <h1>Welcome to My GitHub Profile</h1>
+  <p>
+    Hi there! 👋 I'm <b>Alou Dicko</b>, a passionate developer and cybersecurity enthusiast from Ouagadougou, Burkina Faso.
+    I'm a 3rd-year Licence MIAGE student at IBAM, specializing in DevOps, full-stack development, and cybersecurity.
+    I'm always open to collaborations and new opportunities!
+  </p>
+
+  <p>
+    <a href="mailto:dickoalou04@gmail.com"><img src="https://img.shields.io/badge/Email-dickoalou04%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://www.linkedin.com/in/dickoalou"><img src="https://img.shields.io/badge/LinkedIn-Alou%20Dicko-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/okcid92"><img src="https://img.shields.io/badge/GitHub-okcid92-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  </p>
 </div>
 
 ---
 
-## 📞 Get In Touch
+##  `About Me`
 
-- 📧 Email: [dickoalou04@gmail.com](mailto:dickoalou04@gmail.com)
-- 💼 LinkedIn: [Alou Dicko](www.linkedin.com/in/dickoalou)
-- 🐙 GitHub: [okcid92](https://github.com/okcid92)
-- 📍 Location: Ouagadougou, Burkina Faso
+-  **Education**: 3rd-year Licence MIAGE student at IBAM (Institut Burkinabè des Arts et Métiers)
+-  **Professional Goal**: Pursuing a Master's degree in Cybersecurity
+-  Learning advanced techniques in **Cybersecurity**, **DevOps** (containerization & orchestration), and Machine Learning
+-  Looking to collaborate on open source projects, innovative tech solutions, and cybersecurity initiatives
+-  Ask me about **Django**, **React**, **Machine Learning**, **Docker**, **Linux**, **Bash scripting**, and **Cybersecurity**
+-  How to reach me: [dickoalou04@gmail.com](mailto:dickoalou04@gmail.com)
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=okcid92&style=flat-square)
+## `Spec-Driven Coding Philosophy`
+
+> I firmly believe in spec-driven coding — an approach where the clarity of specifications dictates the precision and fluidity of execution. Before writing a single line of code, I structure clear requirements, robust architectures, and precise API contracts. <br>Far from being a constraint, a solid spec is the ultimate launchpad for coding with speed, intent, and efficiency. It allows me to channel technical creativity while guaranteeing solutions that are elegant, highly scalable, and perfectly reliable. 🚀
+
+---
+
+##  `Skills`
+
+**Languages I have used**
+
+<p>
+  <img src="https://img.shields.io/badge/-Python-0f172a?style=flat-square&logo=python" alt="Python" />
+  <img src="https://img.shields.io/badge/-JavaScript-0f172a?style=flat-square&logo=javascript" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-Bash-0f172a?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/-HTML5-0f172a?style=flat-square&logo=HTML5" alt="HTML5" />
+</p>
+
+**Some of the technologies I have worked with**
+
+<p>
+  <img src="https://img.shields.io/badge/-Linux-0f172a?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/-Git-0f172a?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/-GitHub-0f172a?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/-Docker-0f172a?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/-DevOps-0f172a?style=flat-square&logo=azuredevops&logoColor=0078D7" alt="DevOps" />
+  <img src="https://img.shields.io/badge/-Django-0f172a?style=flat-square&logo=django&logoColor=092E20" alt="Django" />
+  <img src="https://img.shields.io/badge/-React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/-PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=336791" alt="PostgreSQL" />
+</p>
+
+---
+
+##  `GitHub Stats`
+
+<div align="center">
+  <a href="https://stats.hyo.dev/stats/okcid92">
+    <img src="https://stats.hyo.dev/api/github-stats-advanced?login=okcid92" alt="Advanced GitHub Stats" width="100%" />
+  </a>
+</div>
+
+---
+
+##  `Get In Touch`
+
+-  Email: [dickoalou04@gmail.com](mailto:dickoalou04@gmail.com)
+-  LinkedIn: [Alou Dicko](https://www.linkedin.com/in/dickoalou)
+-  GitHub: [okcid92](https://github.com/okcid92)
+-  Location: Ouagadougou, Burkina Faso
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=okcid92&style=flat-square&color=7c3aed" alt="Profile Views" />
+</div>
