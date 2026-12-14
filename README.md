@@ -33,22 +33,6 @@ I'm now aiming for a **Master's degree in Cybersecurity**, and I'm open to inter
 
 ---
 
-## `Featured Projects`
-
-### 🔹 SparTrack
-Short description of the application in one or two sentences (what problem it solves, for whom).
-**Stack:** À COMPLÉTER · [Repository](https://github.com/okcid92/NOM-DU-DEPOT)
-
-### 🔹 Monitoring & Cybersecurity Supervision Solution
-Supervision platform combining time-series metrics (InfluxDB), AI-assisted analysis and automated alerting to detect abnormal activity.
-**Stack:** InfluxDB · Python · Bash · Linux · [Repository](https://github.com/okcid92/NOM-DU-DEPOT)
-
-### 🔹 Air Burkina Website Redesign
-Full redesign of the Air Burkina website: data extraction script, then an animated modern frontend.
-**Stack:** À COMPLÉTER · [Repository](https://github.com/okcid92/NOM-DU-DEPOT) · [Demo](https://)
-
----
-
 ## `Development Philosophy`
 
 > I believe in **spec-driven development**: clear specifications lead to precise, fast and reliable execution.
